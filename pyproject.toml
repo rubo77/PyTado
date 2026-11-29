@@ -45,6 +45,9 @@ pytado = "pytado.__main__:main"
 platforms = ["any"]
 zip-safe = false
 
+[tool.setuptools.packages.find]
+include = ["PyTado*"]
+
 [tool.black]
 line-length = 100
 target-version = ["py311"]
